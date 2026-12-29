@@ -1,14 +1,26 @@
 # Атлас кода для 1С
 
-[![Версия 1.2.6](https://img.shields.io/badge/version-1.2.6-6554D9)](https://github.com/FanagoS/atlas-code-1c/releases) ![Windows x64](https://img.shields.io/badge/Windows-x64-155B80) [![Нейро 1С](https://img.shields.io/badge/Neuro-1C-00856B)](https://github.com/FanagoS/neuro-1c)
+[![Версия 1.8.0](https://img.shields.io/badge/version-1.8.0-6554D9)](https://github.com/FanagoS/atlas-code-1c/releases) ![Windows x64](https://img.shields.io/badge/Windows-x64-155B80) [![Нейро 1С](https://img.shields.io/badge/Neuro-1C-00856B)](https://github.com/FanagoS/neuro-1c)
 
 **Посмотрите, как связаны объекты конфигурации, и вернитесь к прошлому решению в новом чате.** Атлас строит локальный граф по выгрузке XML и BSL. Начните с одного регистра, найдите связанные методы и откройте проверенные способы решения похожих задач.
 
-**[Открыть на сайте](https://neuro-1c.ru/products/16) · [Быстрый старт](docs/start.md) · [Скачать примеры ZIP](https://github.com/FanagoS/atlas-code-1c/releases/download/v1.2.6/atlas-code-1c-starter.zip) · [Вопросы и ошибки](https://github.com/FanagoS/atlas-code-1c/issues/new/choose)**
+**[Открыть на сайте](https://neuro-1c.ru/products/16) · [Быстрый старт](docs/start.md) · [Скачать примеры ZIP](https://github.com/FanagoS/atlas-code-1c/releases/download/v1.8.0/atlas-code-1c-starter.zip) · [Вопросы и ошибки](https://github.com/FanagoS/atlas-code-1c/issues/new/choose)**
 
 [![Бонус начислен дважды — открыть видео](assets/cover.jpg)](https://neuro-1c.ru/products/16#product-video)
 
 [▶ Смотреть демонстрацию](https://neuro-1c.ru/products/16#product-video) · [Условия и стоимость](https://neuro-1c.ru/products/16#plans) · [Личный кабинет](https://account.neuro-1c.ru/licenses)
+
+*Видео и прежние снимки графа показывают учебный разбор бонуса. Актуальное окно версии 1.8.0 показано ниже.*
+
+## Что изменит правка метода
+
+Откройте **Разбор кода → Досье объекта**. В учебном документе «ОказаниеУслуг» видны два реквизита, один модуль и один регистр движений. Отсюда можно перейти к исходной строке и проверить, откуда вызывается расчёт.
+
+![Досье вымышленного документа ОказаниеУслуг в Атласе 1.8.0](assets/dossier.png)
+
+[Шесть возможностей и семь команд MCP](docs/analysis.md) · [Обновление с 1.2.6](docs/upgrade.md) · [Аргументы для учебной проверки](examples/analysis.example.json) · [Выпуск 1.8.0](https://github.com/FanagoS/atlas-code-1c/releases/tag/v1.8.0)
+
+Кроме досье, в этом разделе можно проследить цепочку вызовов BSL, сопоставить расширения, открыть сохранённое поколение графа, выбрать из 14 шаблонов и найти справку в своей версии БСП.
 
 ## Попробуйте на учебном проекте
 
@@ -28,7 +40,7 @@
 <details>
 <summary>Какие объекты помощник уже проверял</summary>
 
-Слой «Вызовы ИИ» показывает наблюдаемые обращения и частые переходы. Снимки сделаны на учебной симуляции версии 1.1.0. Интерфейс текущей версии может отличаться.
+На снимке слой «Вызовы ИИ» показывает обращения и частые переходы. В 1.8.0 откройте «Чтения и запросы». Снимки сделаны на учебной симуляции версии 1.1.0. Интерфейс текущей версии может отличаться.
 
 ![Связи объектов на слое вызовов ИИ](assets/activity.png)
 

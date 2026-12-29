@@ -1,0 +1,48 @@
+[
+  {
+    "name": "get_object_dossier",
+    "arguments": {
+      "object": "Документ.ОказаниеУслуг"
+    }
+  },
+  {
+    "name": "trace_call_chain",
+    "arguments": {
+      "method": "ОбщийМодуль.БонусыВрачей.НачислитьБонус",
+      "direction": "both",
+      "depth": 2
+    }
+  },
+  {
+    "name": "compare_base_and_extension",
+    "arguments": {
+      "object": "ОбщийМодуль.УсловияСкидок",
+      "extension": "Проверка"
+    }
+  },
+  {
+    "name": "resolve_effective_entity",
+    "arguments": {
+      "entity": "ОбщийМодуль.УсловияСкидок.Рассчитать",
+      "context": "server"
+    }
+  },
+  {
+    "name": "atlas_projects",
+    "arguments": {
+      "action": "list"
+    }
+  },
+  {
+    "name": "search_code_templates",
+    "arguments": {
+      "query": "Параметры запроса"
+    }
+  },
+  {
+    "name": "search_bsp_help",
+    "arguments": {
+      "query": "файл"
+    }
+  }
+]
